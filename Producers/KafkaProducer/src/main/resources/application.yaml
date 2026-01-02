@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+spring:
+  kafka:
+    bootstrap-servers: localhost:9092
+
+app:
+  topic: orders.v1,Users.v1,Cart.v1

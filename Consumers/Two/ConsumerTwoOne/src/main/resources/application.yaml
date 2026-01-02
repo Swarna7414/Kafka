@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: ConsumerTwoOne
+server:
+  port: 8083
