@@ -1,5 +1,8 @@
 spring:
   application:
     name: ConsumerTwoTwo
+  kafka:
+    consumer:
+      enable-auto-commit: false
 server:
   port: 8085

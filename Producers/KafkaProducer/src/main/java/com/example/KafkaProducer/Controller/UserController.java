@@ -20,4 +20,5 @@ public class UserController {
         userProducer.sendUser(userEvent);
         return "Done and Dusted";
     }
+
 }
